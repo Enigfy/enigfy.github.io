@@ -7,12 +7,13 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 ## Structure
 
 - `index.html` — Home page
-- `montecarlo.html`, `monaco.html`, `marienbad.html`, `mentiroso.html`, `moebius.html` — App pages. `marienbad.html` holds the misère-Nim cat game (moved from `montecarlo.html` on 26 Nov 2026); `montecarlo.html`, `monaco.html`, `mentiroso.html` and `moebius.html` are placeholders.
+- `montecarlo.html` — the Monte Carlo app: one short statement (name of the app, its two games, links to the game pages, its privacy policy and the terms). No features, modes, purchases or prices (owner's rule, 10 Dec 2026: the site describes the games, it is not a marketing site for the app).
+- `marienbad.html`, `mentiroso.html` — the two games of Monte Carlo: tagline, short intro, "The Game Rules", "History". `marienbad.html` is the model for the structure and voice of game pages.
+- `moebius.html` — placeholder for Moebius, a separate Enigfy app in preparation.
 - `contact.html` — Contact page
 - `privacy.html` — General privacy notice
-- `privacy-montecarlo.html`, `privacy-monaco.html` — Per-app privacy policies. App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
+- `privacy-montecarlo.html`, `privacy-moebius.html` — Per-app privacy policies (Moebius is a placeholder). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
 - `terms.html` — Terms of Use
-- `privacy-montecarlo.md`, `privacy-monaco.md` — Earlier drafts of the per-app policies; see "Privacy policies" below
 - `assets/css/style.css` — The only stylesheet
 - `favicon.*`, `apple-touch-icon.png`, `web-app-manifest-*.png`, `site.webmanifest` — Icons and web-app manifest
 - `CNAME` — Custom domain (`www.enigfy.com`). Do not edit or delete; GitHub Pages drops the domain without it.
@@ -21,7 +22,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 
 There is no templating and no build step. Every page is a standalone HTML file that repeats the same `<head>` icon links, header, `<nav>` and `<footer>`, so a change to any of these must be made in **every** `.html` file.
 
-- **Nav order:** Home · Monte Carlo · Monaco · Marienbad · Mentiroso · Moebius (set 26 Nov 2026, same on every page). The current page's link carries `class="active"`.
+- **Nav order:** Home · Monte Carlo · Marienbad · Mentiroso · Moebius (set 10 Dec 2026, same on every page). The current page's link carries `class="active"`.
 - **Footer:** `© 2026 Enigfy`, then Contact · Terms · Privacy.
 - **Body:** page title in `h1.page-title`, subtitle in `p.page-meta`, content inside `div.prose`.
 
@@ -35,8 +36,8 @@ There is no templating and no build step. Every page is a standalone HTML file t
 ## Privacy policies
 
 - The published `.html` page is authoritative: it is what Apple reviewers and users read. Edit the `.html`.
-- The `.md` files were the drafting sources but have drifted from the published pages (e.g. `privacy-monaco.md` is a full policy, while `privacy-monaco.html` is a stub). Do not treat them as current. GitHub Pages also serves them publicly as raw files. Whether to delete them or regenerate the HTML from them is undecided.
-- What a policy says about an app (data stored, servers, third parties) must come from that app's own specification, not from this repo or from memory. For Monte Carlo, that is the 2.0 architecture proposal and execution plan in `~/Projects/montecarlo/docs/`; for Monaco, `~/Projects/monaco/`.
+- There are no Markdown sources in the repo any more (the old `.md` drafts were deleted on 10 Dec 2026). Policy drafts live in the app's own docs, e.g. `~/Projects/montecarlo/docs/release/Privacy-Policy-2.0.md`.
+- What a policy says about an app (data stored, servers, third parties) must come from that app's own specification, not from this repo or from memory. For Monte Carlo, that is `~/Projects/montecarlo/docs/` (release documents under `docs/release/`).
 - When a policy changes materially, update its "Effective Date" line.
 
 ## Deployment
@@ -45,13 +46,14 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (26 November 2026, evening)
+## Current state (10 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
-- **Nim game renamed Monte Carlo → Marienbad (26 Nov 2026).** The game description moved from `montecarlo.html` to the new `marienbad.html`; `montecarlo.html` now says "Description under preparation". Home says "Our first game is Marienbad."
-- **Not yet renamed (pending owner approval):** `privacy-montecarlo.html` (24 mentions of Monte Carlo) and the link label "Privacy Policy — Monte Carlo" plus meta description in `privacy.html`. These are privacy content and need an approved draft.
-- **Marienbad page is out of date.** `marienbad.html` (and `privacy-montecarlo.html`, effective 27 April 2026) still describe 1.x: Versus play through the opponent's browser and the Enigfy Rails server on Render. That server was retired on 16 November 2026, and 2.0 uses GameKit. Both pages need a rewrite for 2.0, timed with its release.
-- **Mentiroso, Moebius, Monaco:** placeholder pages ("In preparation").
-- **Monaco:** `privacy-monaco.html` is a stub ("In preparation"), and it has a stray closing `</div>`.
-- An earlier Marienbad page and its privacy policy were removed on 22 May 2026; `marienbad.html` was re-created on 26 Nov 2026 for the Nim game.
+- **Aligned with Monte Carlo 2.0 (10 Dec 2026)**, per the "Website Alignment Spec 2.0". Monte Carlo 2.0 is iPhone only, has two games (Marienbad and Mentiroso), plays with a friend through Game Center, has no Enigfy server, and sells two one-time in-app purchases. The site must not mention chess, any future game, or the retired 1.x words (Casino, Versus, Pro, cheat pack, Alex/Bob, QR or invite codes, browser play).
+- **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
+- **Home** names the app and its two games. **Monte Carlo** page is a short statement with a plain App Store link (id6763022479).
+- **Marienbad** keeps its rules and History; the 1.x feature sections (two computers, stars, Versus) were removed. **Mentiroso** has its rules (from `Mentiroso-Specification.md` §3) and a History section.
+- **Privacy:** hub lists Monte Carlo and Moebius, and says the site sets no cookies and uses no analytics (the stylesheet still loads Google Fonts). `privacy-montecarlo.html` is the 2.0 policy, effective 10 Dec 2026 (same URL as in App Store Connect). `privacy-moebius.html` is a placeholder.
+- **Terms:** effective 10 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit and Game Center; §13 points to the per-app policies.
+- The `.md` policy drafts were deleted from the repo.
