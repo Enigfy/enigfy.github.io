@@ -47,7 +47,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (14 December 2026)
+## Current state (17 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
@@ -56,6 +56,7 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Home** names the app and its two games. **Monte Carlo** page is a short statement with a plain App Store link (id6763022479).
 - **Marienbad** keeps its rules and History; the 1.x feature sections (two computers, stars, Versus) were removed. **Mentiroso** has its rules (from `Mentiroso-Specification.md` §3) and a History section.
 - **Voynich added (14 Dec 2026):** nav tab on every page, `voynich.html` (no App Store link yet; the app is not released), and `privacy-voynich.html`, effective 14 Dec 2026, from the app's own privacy statement (Data Not Collected; one connection, to Yale's image server). Listed on the privacy hub.
+- **Voynich transcription credit (17 Dec 2026):** `voynich.html` credits the ZL transcription by René Zandbergen and Gabriel Landini, linked to voynich.nu, used with permission (Voynich decision D39). The privacy page is unchanged; the app makes no connection to voynich.nu.
 - **Privacy:** hub lists Monte Carlo, Moebius and Voynich, and says the site sets no cookies and uses no analytics (the stylesheet still loads Google Fonts). `privacy-montecarlo.html` is the 2.0 policy, effective 10 Dec 2026 (same URL as in App Store Connect). `privacy-moebius.html` is a placeholder.
 - **Terms:** effective 10 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit and Game Center; §13 points to the per-app policies.
 - The `.md` policy drafts were deleted from the repo.
