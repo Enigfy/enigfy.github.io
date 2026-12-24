@@ -6,7 +6,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 
 ## Structure
 
-- `index.html` — Home page
+- `index.html` — Home page: what Enigfy is, then the list of apps (name, status, one line, devices), each row linking to the app's page.
 - `montecarlo.html` — the Monte Carlo app: one short statement (name of the app, its two games, links to the game pages, its privacy policy and the terms). No features, modes, purchases or prices (owner's rule, 10 Dec 2026: the site describes the games, it is not a marketing site for the app).
 - `marienbad.html`, `mentiroso.html` — the two games of Monte Carlo: tagline, short intro, "The Game Rules", "History". `marienbad.html` is the model for the structure and voice of game pages.
 - `moebius.html` — placeholder for Moebius, a separate Enigfy app in preparation.
@@ -17,6 +17,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 - `privacy-montecarlo.html`, `privacy-moebius.html`, `privacy-voynich.html`, `privacy-midway.html` — Per-app privacy policies (Moebius is a placeholder). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
 - `terms.html` — Terms of Use
 - `assets/css/style.css` — The only stylesheet
+- `assets/fonts/` — Cormorant Garamond and DM Sans (`.woff2`, Latin and Latin Extended) with their SIL Open Font Licenses. The fonts are served from the site; nothing is loaded from Google Fonts.
 - `favicon.*`, `apple-touch-icon.png`, `web-app-manifest-*.png`, `site.webmanifest` — Icons and web-app manifest
 - `CNAME` — Custom domain (`www.enigfy.com`). Do not edit or delete; GitHub Pages drops the domain without it.
 
@@ -24,9 +25,12 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 
 There is no templating and no build step. Every page is a standalone HTML file that repeats the same `<head>` icon links, header, `<nav>` and `<footer>`, so a change to any of these must be made in **every** `.html` file.
 
-- **Nav order:** Home · Monte Carlo · Marienbad · Mentiroso · Moebius · Voynich · Midway (Voynich added 14 Dec 2026, Midway 18 Dec 2026, same on every page; with seven links Midway may wrap to a second line at desktop width, which is accepted). The current page's link carries `class="active"`.
+- **Nav order:** Home · Monte Carlo · Marienbad · Mentiroso · Moebius · Voynich · Midway (Voynich added 14 Dec 2026, Midway 18 Dec 2026, same on every page; the links sit centred on one line at desktop width and wrap to two lines on a phone). The current page's link carries `class="active"`.
 - **Footer:** `© 2026 Enigfy`, then Contact · Terms · Privacy.
 - **Body:** page title in `h1.page-title`, subtitle in `p.page-meta`, content inside `div.prose`.
+- **Eyebrow:** app and game pages carry a `p.eyebrow` line above the title that says what the page is: `App · devices · status` on app pages (status is `On the App Store` or `In preparation`), `Game · Part of Monte Carlo` on game pages. The same status appears in the app's row on the Home page; change both together when an app is released.
+- **Helper classes inside `.prose`:** `p.lead` (the opening paragraph), `p.credit` (source and credit lines), `p.action` with `a.button` (the App Store link), `p.page-links` (privacy and terms links at the end of an app page), `div.board` (the Marienbad starting position drawn as dots).
+- **Look:** sober and understated, dark, one serif and one sans, hairline rules, no pictures or decoration; gold only for text links, red only for the dot of the wordmark. Leica's website is the reference when in doubt (owner, 24 Dec 2026).
 
 ## Naming conventions
 
@@ -48,17 +52,18 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (18 December 2026)
+## Current state (24 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
 - **Aligned with Monte Carlo 2.0 (10 Dec 2026)**, per the "Website Alignment Spec 2.0". Monte Carlo 2.0 is iPhone only, has two games (Marienbad and Mentiroso), plays with a friend through Game Center, has no Enigfy server, and sells two one-time in-app purchases. The site must not mention chess, any future game, or the retired 1.x words (Casino, Versus, Pro, cheat pack, Alex/Bob, QR or invite codes, browser play).
 - **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
-- **Home** names the app and its two games. **Monte Carlo** page is a short statement with a plain App Store link (id6763022479).
+- **Design refresh (24 Dec 2026):** new stylesheet (larger type, better contrast, centred nav between hairlines, eyebrow lines, quiet App Store button), self-hosted fonts, and a Home page that lists the four apps with their status. Voynich, Midway and Moebius are marked "In preparation". No policy or Terms text was changed.
+- **Home** says what Enigfy is and lists Monte Carlo (with its two games), Voynich, Midway and Moebius. **Monte Carlo** page is a short statement with a plain App Store link (id6763022479).
 - **Marienbad** keeps its rules and History; the 1.x feature sections (two computers, stars, Versus) were removed. **Mentiroso** has its rules (from `Mentiroso-Specification.md` §3) and a History section.
 - **Voynich added (14 Dec 2026):** nav tab on every page, `voynich.html` (no App Store link yet; the app is not released), and `privacy-voynich.html`, effective 14 Dec 2026, from the app's own privacy statement (Data Not Collected; one connection, to Yale's image server). Listed on the privacy hub.
 - **Voynich transcription credit (17 Dec 2026):** `voynich.html` credits the ZL transcription by René Zandbergen and Gabriel Landini, linked to voynich.nu, used with permission (Voynich decision D39). The privacy page is unchanged; the app makes no connection to voynich.nu.
 - **Midway added (18 Dec 2026):** nav tab on every page, `midway.html` (no App Store link yet; the app is not released), and `privacy-midway.html`, effective 18 Dec 2026, checked against the app's code (Data Not Collected; no server and no connection; Photos add-only and picker; clipboard only on tap; ages 13+). Listed on the privacy hub.
-- **Privacy:** hub lists Monte Carlo, Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (the stylesheet still loads Google Fonts). `privacy-montecarlo.html` is the 2.0 policy, effective 10 Dec 2026 (same URL as in App Store Connect). `privacy-moebius.html` is a placeholder.
+- **Privacy:** hub lists Monte Carlo, Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). `privacy-montecarlo.html` is the 2.0 policy, effective 10 Dec 2026 (same URL as in App Store Connect). `privacy-moebius.html` is a placeholder.
 - **Terms:** effective 10 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit and Game Center; §13 points to the per-app policies.
 - The `.md` policy drafts were deleted from the repo.
