@@ -52,7 +52,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (24 December 2026)
+## Current state (25 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
@@ -64,6 +64,7 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Voynich added (14 Dec 2026):** nav tab on every page, `voynich.html` (no App Store link yet; the app is not released), and `privacy-voynich.html`, effective 14 Dec 2026, from the app's own privacy statement (Data Not Collected; one connection, to Yale's image server). Listed on the privacy hub.
 - **Voynich transcription credit (17 Dec 2026):** `voynich.html` credits the ZL transcription by René Zandbergen and Gabriel Landini, linked to voynich.nu, used with permission (Voynich decision D39). The privacy page is unchanged; the app makes no connection to voynich.nu.
 - **Midway added (18 Dec 2026):** nav tab on every page, `midway.html` (no App Store link yet; the app is not released), and `privacy-midway.html`, effective 18 Dec 2026, checked against the app's code (Data Not Collected; no server and no connection; Photos add-only and picker; clipboard only on tap; ages 13+). Listed on the privacy hub.
+- **Midway update (25 Dec 2026):** `midway.html` says the app is in preparation with 101 planned ciphers (no count of finished ones) and states no account, ads, tracking, connection or camera. `privacy-midway.html`, effective 25 Dec 2026, adds favorites and the Basic/Advanced view as stored on device, and drops the clipboard line (the paste button was removed from the app).
 - **Privacy:** hub lists Monte Carlo, Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). `privacy-montecarlo.html` is the 2.0 policy, effective 10 Dec 2026 (same URL as in App Store Connect). `privacy-moebius.html` is a placeholder.
 - **Terms:** effective 10 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit and Game Center; §13 points to the per-app policies.
 - The `.md` policy drafts were deleted from the repo.
