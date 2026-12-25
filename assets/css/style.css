@@ -455,24 +455,25 @@ nav a.active {
 .prose a.button,
 .app-card > a.button {
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.66rem;
   font-weight: 400;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--text);
+  white-space: nowrap;
+  color: var(--gold-dim);
   border: 1px solid var(--border-strong);
-  padding: 12px 22px 11px;
-  transition: border-color 0.2s ease, background 0.2s ease;
+  padding: 9px 16px 8px;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
 .app-card > a.button {
-  margin-top: 24px;
+  margin-top: 27px;
 }
 
 .prose a.button:hover,
 .app-card > a.button:hover {
-  color: var(--text);
-  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--gold);
+  border-color: var(--gold-dim);
   background: var(--bg-hover);
 }
 

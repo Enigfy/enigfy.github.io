@@ -30,7 +30,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - **Body:** page title in `h1.page-title`, subtitle in `p.page-meta`, content inside `div.prose`.
 - **Eyebrow:** app and game pages carry a `p.eyebrow` line above the title that says what the page is: `App · devices · status` on app pages (status is `On the App Store` or `In preparation`), `Game · Part of Monte Carlo` on game pages. An app in preparation shows the same status in its row on the Home page. A released app shows the "View on the App Store" button there instead (`li.app-card.has-button` with `a.button`), the same button as on its app page; change both pages together when an app is released.
 - **Helper classes inside `.prose`:** `p.lead` (the opening paragraph), `p.credit` (source and credit lines), `p.action` with `a.button` (the App Store link), `p.page-links` (privacy and terms links at the end of an app page), `div.board` (the Marienbad starting position drawn as dots).
-- **Look:** sober and understated, dark, one serif and one sans, hairline rules, no pictures or decoration; gold only for text links, red only for the dot of the wordmark. Leica's website is the reference when in doubt (owner, 24 Dec 2026).
+- **Look:** sober and understated, dark, one serif and one sans, hairline rules, no pictures or decoration; gold only for text links and the App Store button (its text matches the size of the "In preparation" status), red only for the dot of the wordmark. Leica's website is the reference when in doubt (owner, 24 Dec 2026).
 
 ## Naming conventions
 
