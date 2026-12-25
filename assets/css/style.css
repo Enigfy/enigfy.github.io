@@ -234,6 +234,10 @@ nav a.active {
   margin-bottom: 36px;
 }
 
+.page-title + .prose {
+  margin-top: 28px;
+}
+
 /* ── App list (home page) ────────────────────────────────────────────────── */
 .section-label {
   font-size: 0.7rem;
@@ -287,8 +291,12 @@ nav a.active {
   white-space: nowrap;
 }
 
-.app-status.is-live {
-  color: var(--gold-dim);
+/* A released app: the App Store button sits beside the row's own link */
+.app-card.has-button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 24px;
+  align-items: start;
 }
 
 .app-tagline {
@@ -444,7 +452,8 @@ nav a.active {
   margin: 30px 0 0;
 }
 
-.prose a.button {
+.prose a.button,
+.app-card > a.button {
   display: inline-block;
   font-size: 0.72rem;
   font-weight: 400;
@@ -456,7 +465,12 @@ nav a.active {
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-.prose a.button:hover {
+.app-card > a.button {
+  margin-top: 24px;
+}
+
+.prose a.button:hover,
+.app-card > a.button:hover {
   color: var(--text);
   border-color: rgba(255, 255, 255, 0.5);
   background: var(--bg-hover);
@@ -565,6 +579,19 @@ footer a:hover {
 
   .app-card > a {
     grid-template-columns: 1fr;
+  }
+
+  .app-card.has-button {
+    grid-template-columns: 1fr;
+  }
+
+  .app-card.has-button > a:first-child {
+    padding-bottom: 14px;
+  }
+
+  .app-card > a.button {
+    justify-self: start;
+    margin: 0 0 24px;
   }
 
   .app-status {
