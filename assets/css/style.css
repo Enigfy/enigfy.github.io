@@ -306,15 +306,6 @@ nav a.active {
   margin-top: 4px;
 }
 
-.motto {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.2rem;
-  color: var(--text-muted);
-  text-align: center;
-  margin-top: 64px;
-}
-
 /* ── Prose (content and legal pages) ─────────────────────────────────────── */
 .prose > p,
 .prose > ul {

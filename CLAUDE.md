@@ -1,6 +1,6 @@
 # Enigfy.com
 
-Static website for Enigfy, a Tech Lab — where people and technology come to play. This folder (`~/Projects/enigfy.com/`) is the Git repo `Enigfy/enigfy.github.io`, published by GitHub Pages at the custom domain www.enigfy.com.
+Static website for Enigfy, a Tech Lab — playing where people meet technology. This folder (`~/Projects/enigfy.com/`) is the Git repo `Enigfy/enigfy.github.io`, published by GitHub Pages at the custom domain www.enigfy.com.
 
 Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform/CLAUDE.md`; where this file and that one disagree, the platform file wins and this file is the bug.
 
@@ -60,7 +60,7 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
 - **Design refresh (24 Dec 2026):** new stylesheet (larger type, better contrast, centred nav between hairlines, eyebrow lines, quiet App Store button), self-hosted fonts, and a Home page that lists the four apps with their status. Voynich, Midway and Moebius are marked "In preparation". No policy or Terms text was changed.
 - **Home** says what Enigfy is and lists Monte Carlo (with its two games), Voynich, Midway and Moebius. **Monte Carlo** page is a short statement with a plain App Store link (id6763022479).
-- **Home intro reworded (25 Dec 2026):** title "Where people and technology come to play", and a new opening paragraph. The "Tech Lab" eyebrow and the line "Enigfy makes apps for iPhone and iPad." are unchanged.
+- **Home intro (25 Dec 2026):** the motto "Mistakes improve with repetition" is the headline (owner's choice; it used to sit at the foot of the page). Tone of the intro: witty, simple, tongue in cheek.
 - **Marienbad** keeps its rules and History; the 1.x feature sections (two computers, stars, Versus) were removed. **Mentiroso** has its rules (from `Mentiroso-Specification.md` §3) and a History section.
 - **Voynich added (14 Dec 2026):** nav tab on every page, `voynich.html` (no App Store link yet; the app is not released), and `privacy-voynich.html`, effective 14 Dec 2026, from the app's own privacy statement (Data Not Collected; one connection, to Yale's image server). Listed on the privacy hub.
 - **Voynich transcription credit (17 Dec 2026):** `voynich.html` credits the ZL transcription by René Zandbergen and Gabriel Landini, linked to voynich.nu, used with permission (Voynich decision D39). The privacy page is unchanged; the app makes no connection to voynich.nu.
