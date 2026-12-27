@@ -8,12 +8,12 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 
 - `index.html` — Home page: what Enigfy is, then the list of apps (name, status, one line, devices), each row linking to the app's page.
 - `marienbad.html` — the Marienbad app (iPhone and iPad, in preparation; misère Nim): tagline, short intro, "The Game Rules", "History", links to its privacy policy and the terms.
-- `moebius.html` — placeholder for Moebius, a separate Enigfy app in preparation.
+- `museum.html` — placeholder for Museum, an Enigfy app in preparation (not Midway, which is itself described as a museum of ciphers).
 - `voynich.html` — the Voynich app (iPad and iPhone, reads the Voynich Manuscript in Yale's scans), on the App Store: launch text, App Store button, the Yale and ZL transcription credit lines, links to its privacy policy and the terms. Launch text: `~/Projects/voynich/docs/Voynich-App-Store-Text.md`.
 - `midway.html` — the Midway app (iPhone and iPad, a museum of historical ciphers you can use): teaser only until launch, links to its privacy policy and the terms. Launch text: `~/Projects/midway/docs/prompts/2026-12-18-website-midway-page-code.md`.
 - `contact.html` — Contact page
 - `privacy.html` — General privacy notice
-- `privacy-marienbad.html`, `privacy-moebius.html`, `privacy-voynich.html`, `privacy-midway.html` — Per-app privacy policies (Moebius is a placeholder). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
+- `privacy-marienbad.html`, `privacy-midway.html`, `privacy-voynich.html` — Per-app privacy policies (Museum has none yet). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
 - `privacy-montecarlo.html` — policy of the retired Monte Carlo app. No page links to it; it stays reachable because installed copies of the app link to it.
 - `terms.html` — Terms of Use
 - `assets/css/style.css` — The only stylesheet
@@ -25,7 +25,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 
 There is no templating and no build step. Every page is a standalone HTML file that repeats the same `<head>` icon links, header, `<nav>` and `<footer>`, so a change to any of these must be made in **every** `.html` file.
 
-- **Nav order:** Home · Marienbad · Moebius · Voynich · Midway (same on every page; the links sit centred on one line at desktop width). The current page's link carries `class="active"`.
+- **Nav order:** Home · Marienbad · Midway · Museum · Voynich (same on every page; the links sit centred on one line at desktop width). The current page's link carries `class="active"`. Every list of apps (Home intro, Home rows, privacy hub) follows the same order.
 - **Footer:** `© 2026 Enigfy`, then Contact · Terms · Privacy.
 - **Body:** page title in `h1.page-title`, subtitle in `p.page-meta`, content inside `div.prose`.
 - **Eyebrow:** app pages carry a `p.eyebrow` line above the title that says what the page is: `App · devices · status` (status is `On the App Store` or `In preparation`). An app in preparation shows the same status in its row on the Home page. A released app shows the "View on the App Store" button there instead (`li.app-card.has-button` with `a.button`), the same button as on its app page; change both pages together when an app is released.
@@ -34,7 +34,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 
 ## Naming conventions
 
-- Normal spelling in user-facing copy (page titles, nav labels, body text, app name in privacy/terms); one lowercase word in filenames, URLs, anchors and `href` attributes: **Marienbad**/`marienbad`, **Moebius**/`moebius`, **Voynich**/`voynich`, **Midway**/`midway`.
+- Normal spelling in user-facing copy (page titles, nav labels, body text, app name in privacy/terms); one lowercase word in filenames, URLs, anchors and `href` attributes: **Marienbad**/`marienbad`, **Midway**/`midway`, **Museum**/`museum`, **Voynich**/`voynich`.
 - The misère-Nim cat game is called **Marienbad**.
 
 ## Privacy policies
@@ -54,11 +54,12 @@ There is no templating and no build step. Every page is a standalone HTML file t
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
+- **Museum added, Moebius retired (27 Dec 2026):** `museum.html` is a placeholder with a nav item and a Home row, "In preparation"; it has no privacy page until its policy is written and approved. `moebius.html` and `privacy-moebius.html` are deleted (they return 404, no redirects) and every mention is gone from the site. This supersedes the mentions of Moebius in the entries below.
 - **Monte Carlo and Mentiroso retired (27 Dec 2026):** both are off the App Store and were removed from the site at the owner's request: `montecarlo.html` and `mentiroso.html` deleted (they return 404, no redirects), nav items, Home row and every mention gone. Do not mention them again. Only `privacy-montecarlo.html` still exists, unlinked.
 - **Marienbad (27 Dec 2026):** becomes an app of its own again, for iPhone and iPad, in preparation. The page keeps its rules and History; a request for the app's page will follow. Its policy, `privacy-marienbad.html`, is effective 27 Dec 2026, from `~/Projects/marienbad/docs/Privacy-Policy-2.0.md`: unlike the other apps it has a small server (`play.enigfy.com`, at Cloudflare) for games with a friend.
 - **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
 - **Design refresh (24 Dec 2026):** new stylesheet (larger type, better contrast, centred nav between hairlines, eyebrow lines, quiet App Store button), self-hosted fonts, and a Home page that lists the four apps with their status. Voynich, Midway and Moebius are marked "In preparation". No policy or Terms text was changed.
-- **Home** says what Enigfy is and lists Marienbad, Voynich, Midway and Moebius.
+- **Home** says what Enigfy is and lists Marienbad, Midway, Museum and Voynich, in that order.
 - **Home intro (25 Dec 2026):** the motto "Mistakes improve with repetition" is the headline, with no subtitle under it (owner's choice; it replaced "Playing where people meet technology"). The text below it is the owner's: accepted knowledge put to the test, with one line each for Marienbad, Voynich and Midway. Tone of the intro: witty, simple, tongue in cheek.
 - **Voynich added (14 Dec 2026):** nav tab on every page, `voynich.html` (no App Store link yet; the app is not released), and `privacy-voynich.html`, effective 14 Dec 2026, from the app's own privacy statement (Data Not Collected; one connection, to Yale's image server). Listed on the privacy hub.
 - **Voynich transcription credit (17 Dec 2026):** `voynich.html` credits the ZL transcription by René Zandbergen and Gabriel Landini, linked to voynich.nu, used with permission (Voynich decision D39). The privacy page is unchanged; the app makes no connection to voynich.nu.
@@ -66,6 +67,6 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Midway update (25 Dec 2026):** `midway.html` states no account, ads, tracking, connection or camera. `privacy-midway.html`, effective 25 Dec 2026, adds favorites and the Basic/Advanced view as stored on device, and drops the clipboard line (the paste button was removed from the app). The paragraph on 101 planned ciphers was removed the same day (owner's request); the page names no ciphers or count.
 - **Voynich and Midway teasers (25 Dec 2026):** both pages and their Home rows are cut to one or two dry sentences: no features, image counts or age ratings before launch (owner's request). The Yale and ZL transcription credits stay on `voynich.html`. This supersedes the page text described in the Voynich and Midway entries above. The privacy pages are unchanged.
 - **Voynich on the App Store (27 Dec 2026):** version 1.0 was released on 18 Dec 2026 as "Voynich by Enigfy" (id6846188082). `voynich.html` carries the launch text of 1.0, taken from its App Store description, and the App Store button is on that page and in the Home row. This supersedes the Voynich teaser above. `Voynich-App-Store-Text.md` now describes version 1.1 (three layouts, EVA; on hold): do not use that text, or the 1.1 privacy wording in `_platform/site-requests/voynich/`, before 1.1 is out.
-- **Privacy:** hub lists Marienbad, Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). It does not mention the hosting provider or its logs (owner's decision, 10 Dec 2026; applied 27 Dec 2026). `privacy-moebius.html` is a placeholder.
+- **Privacy:** hub lists Marienbad, Midway and Voynich, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). It does not mention the hosting provider or its logs (owner's decision, 10 Dec 2026; applied 27 Dec 2026).
 - **Terms:** effective 27 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit, Game Center and Cloudflare (the server for Marienbad's games with a friend); §13 points to the per-app policies.
 - The `.md` policy drafts were deleted from the repo.
