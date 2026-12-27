@@ -7,13 +7,13 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 ## Structure
 
 - `index.html` — Home page: what Enigfy is, then the list of apps (name, status, one line, devices), each row linking to the app's page.
-- `marienbad.html` — the Marienbad app (iPhone and iPad, in preparation; misère Nim): tagline, short intro, "The Game Rules", "History".
+- `marienbad.html` — the Marienbad app (iPhone and iPad, in preparation; misère Nim): tagline, short intro, "The Game Rules", "History", links to its privacy policy and the terms.
 - `moebius.html` — placeholder for Moebius, a separate Enigfy app in preparation.
 - `voynich.html` — the Voynich app (iPad and iPhone, reads the Voynich Manuscript in Yale's scans), on the App Store: launch text, App Store button, the Yale and ZL transcription credit lines, links to its privacy policy and the terms. Launch text: `~/Projects/voynich/docs/Voynich-App-Store-Text.md`.
 - `midway.html` — the Midway app (iPhone and iPad, a museum of historical ciphers you can use): teaser only until launch, links to its privacy policy and the terms. Launch text: `~/Projects/midway/docs/prompts/2026-12-18-website-midway-page-code.md`.
 - `contact.html` — Contact page
 - `privacy.html` — General privacy notice
-- `privacy-moebius.html`, `privacy-voynich.html`, `privacy-midway.html` — Per-app privacy policies (Moebius is a placeholder). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
+- `privacy-marienbad.html`, `privacy-moebius.html`, `privacy-voynich.html`, `privacy-midway.html` — Per-app privacy policies (Moebius is a placeholder). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
 - `privacy-montecarlo.html` — policy of the retired Monte Carlo app. No page links to it; it stays reachable because installed copies of the app link to it.
 - `terms.html` — Terms of Use
 - `assets/css/style.css` — The only stylesheet
@@ -55,7 +55,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
 - **Monte Carlo and Mentiroso retired (27 Dec 2026):** both are off the App Store and were removed from the site at the owner's request: `montecarlo.html` and `mentiroso.html` deleted (they return 404, no redirects), nav items, Home row and every mention gone. Do not mention them again. Only `privacy-montecarlo.html` still exists, unlinked.
-- **Marienbad (27 Dec 2026):** becomes an app of its own again, for iPhone and iPad, in preparation. The page keeps its rules and History; a request for the app's page will follow. Its privacy policy is to go to `privacy-marienbad.html`.
+- **Marienbad (27 Dec 2026):** becomes an app of its own again, for iPhone and iPad, in preparation. The page keeps its rules and History; a request for the app's page will follow. Its policy, `privacy-marienbad.html`, is effective 27 Dec 2026, from `~/Projects/marienbad/docs/Privacy-Policy-2.0.md`: unlike the other apps it has a small server (`play.enigfy.com`, at Cloudflare) for games with a friend. Terms §12 ("No other third-party services") needs a change before its release.
 - **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
 - **Design refresh (24 Dec 2026):** new stylesheet (larger type, better contrast, centred nav between hairlines, eyebrow lines, quiet App Store button), self-hosted fonts, and a Home page that lists the four apps with their status. Voynich, Midway and Moebius are marked "In preparation". No policy or Terms text was changed.
 - **Home** says what Enigfy is and lists Marienbad, Voynich, Midway and Moebius.
@@ -66,6 +66,6 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Midway update (25 Dec 2026):** `midway.html` states no account, ads, tracking, connection or camera. `privacy-midway.html`, effective 25 Dec 2026, adds favorites and the Basic/Advanced view as stored on device, and drops the clipboard line (the paste button was removed from the app). The paragraph on 101 planned ciphers was removed the same day (owner's request); the page names no ciphers or count.
 - **Voynich and Midway teasers (25 Dec 2026):** both pages and their Home rows are cut to one or two dry sentences: no features, image counts or age ratings before launch (owner's request). The Yale and ZL transcription credits stay on `voynich.html`. This supersedes the page text described in the Voynich and Midway entries above. The privacy pages are unchanged.
 - **Voynich on the App Store (27 Dec 2026):** version 1.0 was released on 18 Dec 2026 as "Voynich by Enigfy" (id6846188082). `voynich.html` carries the launch text of 1.0, taken from its App Store description, and the App Store button is on that page and in the Home row. This supersedes the Voynich teaser above. `Voynich-App-Store-Text.md` now describes version 1.1 (three layouts, EVA; on hold): do not use that text, or the 1.1 privacy wording in `_platform/site-requests/voynich/`, before 1.1 is out.
-- **Privacy:** hub lists Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). It does not mention the hosting provider or its logs (owner's decision, 10 Dec 2026; applied 27 Dec 2026). `privacy-moebius.html` is a placeholder.
+- **Privacy:** hub lists Marienbad, Moebius, Voynich and Midway, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). It does not mention the hosting provider or its logs (owner's decision, 10 Dec 2026; applied 27 Dec 2026). `privacy-moebius.html` is a placeholder.
 - **Terms:** effective 10 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit and Game Center; §13 points to the per-app policies.
 - The `.md` policy drafts were deleted from the repo.
