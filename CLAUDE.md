@@ -7,7 +7,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 ## Structure
 
 - `index.html` — Home page: what Enigfy is, then the list of apps (name, status, one line, devices), each row linking to the app's page.
-- `marienbad.html` — the Marienbad app (iPhone and iPad, in preparation; misère Nim): tagline, short intro, "The Game Rules", "History", links to its privacy policy and the terms.
+- `marienbad.html` — the Marienbad app (iPhone and iPad, on the App Store; misère Nim): tagline, short intro, "The app" with the App Store button, "The Game Rules", "History", links to its privacy policy and the terms.
 - `museum.html` — the Museum app, in preparation (a pocket gallery of the great paintings, with a guide): one-sentence teaser until launch (not Midway, which is itself described as a museum of ciphers).
 - `voynich.html` — the Voynich app (iPad and iPhone, reads the Voynich Manuscript in Yale's scans), on the App Store: launch text, App Store button, the Yale and ZL transcription credit lines, links to its privacy policy and the terms. Launch text: `~/Projects/voynich/docs/Voynich-App-Store-Text.md`.
 - `midway.html` — the Midway app (iPhone and iPad, a museum of historical ciphers you can use): teaser only until launch, links to its privacy policy and the terms. Launch text: `~/Projects/midway/docs/prompts/2026-12-18-website-midway-page-code.md`.
@@ -50,13 +50,13 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (28 December 2026)
+## Current state (29 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
 - **Museum added, Moebius retired (27 Dec 2026):** `museum.html` has a nav item and a Home row, "In preparation". Its one sentence is the owner's own (28 Dec 2026), and the Home teaser and tagline are fitted from it. It has no privacy page until its policy is written and approved. `moebius.html` and `privacy-moebius.html` are deleted (they return 404, no redirects) and every mention is gone from the site. This supersedes the mentions of Moebius in the entries below.
 - **Monte Carlo and Mentiroso retired (27 Dec 2026):** both are off the App Store and were removed from the site at the owner's request: `montecarlo.html` and `mentiroso.html` deleted (they return 404, no redirects), nav items, Home row and every mention gone. Do not mention them again. Only `privacy-montecarlo.html` still exists, unlinked.
-- **Marienbad (27 Dec 2026):** becomes an app of its own again, for iPhone and iPad, in preparation. The page keeps its rules and History; the approved launch text waits in `_platform/site-requests/marienbad/2026-12-28-launch-page.md` for the release of 2.0. Its policy, `privacy-marienbad.html`, is effective 28 Dec 2026 (shorter time limits for games with a friend), from `~/Projects/marienbad/docs/Privacy-Policy-2.0.md`: unlike the other apps it has a small server (`play.enigfy.com`, at Cloudflare) for games with a friend.
+- **Marienbad (27 Dec 2026):** an app of its own again, for iPhone and iPad. Version 2.0 was released on 29 Dec 2026 as "Marienbad by Enigfy" (id6761998025): App Store button on `marienbad.html` and in the Home row, and a section "The app" with the text the owner approved. Mention no other app in connection with it, and no price. The page keeps its rules and History. Its policy, `privacy-marienbad.html`, is effective 28 Dec 2026 (shorter time limits for games with a friend), from `~/Projects/marienbad/docs/Privacy-Policy-2.0.md`: unlike the other apps it has a small server (`play.enigfy.com`, at Cloudflare) for games with a friend.
 - **Former placeholder app removed (10 Dec 2026):** its app page, its privacy page and its nav item were deleted; Moebius took its place in the privacy hub. Deleted URLs return 404; no redirects.
 - **Design refresh (24 Dec 2026):** new stylesheet (larger type, better contrast, centred nav between hairlines, eyebrow lines, quiet App Store button), self-hosted fonts, and a Home page that lists the four apps with their status. Voynich, Midway and Moebius are marked "In preparation". No policy or Terms text was changed.
 - **Home** says what Enigfy is and lists Marienbad, Midway, Museum and Voynich, in that order.
