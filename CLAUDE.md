@@ -10,7 +10,7 @@ Archetype: **Static website**. Platform-wide rules live in `~/Projects/_platform
 - `marienbad.html` — the Marienbad app (iPhone and iPad, on the App Store; misère Nim): tagline, short intro, "The app" with the App Store button, "The Game Rules", "History", links to its privacy policy and the terms.
 - `museum.html` — the Museum app, in preparation (a pocket gallery of the great paintings, with a guide): one-sentence teaser until launch (not Midway, which is itself described as a museum of ciphers).
 - `voynich.html` — the Voynich app (iPad and iPhone, reads the Voynich Manuscript in Yale's scans), on the App Store: launch text, App Store button, the Yale and ZL transcription credit lines, links to its privacy policy and the terms. Launch text: `~/Projects/voynich/docs/Voynich-App-Store-Text.md`.
-- `midway.html` — the Midway app (iPhone and iPad, a museum of historical ciphers you can use): teaser only until launch, links to its privacy policy and the terms. Launch text: `~/Projects/midway/docs/prompts/2026-12-18-website-midway-page-code.md`.
+- `midway.html` — the Midway app (iPhone and iPad, a museum of historical ciphers you can use): the full launch text, published before release (owner's exception, 30 Dec 2026), from `~/Projects/_platform/site-requests/midway/2026-12-30-launch-page.md`, ending with "Coming soon to the App Store." (the App Store button replaces that line on release day: `2026-12-30-app-store-button.md`), then links to its privacy policy and the terms.
 - `contact.html` — Contact page
 - `privacy.html` — General privacy notice
 - `privacy-marienbad.html`, `privacy-midway.html`, `privacy-voynich.html` — Per-app privacy policies (Museum has none yet). App Store records and in-app Help screens are likely to link to these URLs, so don't rename or move them without checking those first.
@@ -50,7 +50,7 @@ There is no templating and no build step. Every page is a standalone HTML file t
 - Remote: `https://github.com/Enigfy/enigfy.github.io.git`. Capital E is canonical.
 - Commit messages: imperative mood, one logical change per commit, as in the existing history.
 
-## Current state (29 December 2026)
+## Current state (30 December 2026)
 
 Update this section with every change that alters it (platform CLAUDE.md, rule 3).
 
@@ -67,6 +67,7 @@ Update this section with every change that alters it (platform CLAUDE.md, rule 3
 - **Midway update (25 Dec 2026):** `midway.html` states no account, ads, tracking, connection or camera. `privacy-midway.html`, effective 25 Dec 2026, adds favorites and the Basic/Advanced view as stored on device, and drops the clipboard line (the paste button was removed from the app). The paragraph on 101 planned ciphers was removed the same day (owner's request); the page names no ciphers or count.
 - **Midway clipboard (28 Dec 2026):** the Paste button is back in the app, so `privacy-midway.html`, effective 28 Dec 2026, says when the app looks for a picture on the clipboard and that it gets it only on Paste. This supersedes the clipboard remark in the entry above.
 - **Voynich and Midway teasers (25 Dec 2026):** both pages and their Home rows are cut to one or two dry sentences: no features, image counts or age ratings before launch (owner's request). The Yale and ZL transcription credits stay on `voynich.html`. This supersedes the page text described in the Voynich and Midway entries above. The privacy pages are unchanged.
+- **Midway launch text (30 Dec 2026):** `midway.html` carries the full launch text before release, at the owner's request ("you can already publish all the texts, do not wait for release day"). It mentions the two optional purchases and the one-day trial, gives no price, and has no App Store link; the status stays "In preparation" and the Home row is unchanged. This supersedes the Midway teaser above.
 - **Voynich on the App Store (27 Dec 2026):** version 1.0 was released on 18 Dec 2026 as "Voynich by Enigfy" (id6846188082). `voynich.html` carries the launch text of 1.0, taken from its App Store description, and the App Store button is on that page and in the Home row. This supersedes the Voynich teaser above. `Voynich-App-Store-Text.md` now describes version 1.1 (three layouts, EVA; on hold): do not use that text, or the 1.1 privacy wording in `_platform/site-requests/voynich/`, before 1.1 is out.
 - **Privacy:** hub lists Marienbad, Midway and Voynich, and says the site sets no cookies and uses no analytics (true of the fonts too since 24 Dec 2026: they are served from the site). It does not mention the hosting provider or its logs (owner's decision, 10 Dec 2026; applied 27 Dec 2026).
 - **Terms:** effective 27 Dec 2026; §1 defers to Apple's standard EULA where it applies; §5 generic in-app purchases; §12 names StoreKit, Game Center and Cloudflare (the server for Marienbad's games with a friend); §13 points to the per-app policies.
