@@ -626,3 +626,41 @@ footer a:hover {
     transition: none !important;
   }
 }
+
+/* ── App icon (Enigfy, the app: owner's exception to "no pictures", 1 Jan 2027) ── */
+.title-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 10px;
+}
+
+.title-with-icon .page-title {
+  margin-bottom: 0;
+}
+
+.app-icon {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 22.5%;
+}
+
+.app-icon-inline {
+  width: 40px;
+  height: 40px;
+  border-radius: 22.5%;
+  vertical-align: -8px;
+  margin-right: 14px;
+}
+
+@media (max-width: 560px) {
+  .title-with-icon {
+    gap: 16px;
+  }
+
+  .app-icon {
+    width: 56px;
+    height: 56px;
+  }
+}
